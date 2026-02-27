@@ -1,0 +1,339 @@
+(ExpressProject "gvs_2_stabilizator_ers"
+  (ProjectVersion "19981106")
+  (SoftwareVersion "24.1 S006 (4326263)  [7/24/2025]-[12/04/25]")
+  (ProjectType "Analog or A/D Mixed Mode")
+  (Folder "Design Resources"
+    (Folder "Library"
+      (File ".\librarii\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File ".\librarii\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File ".\librarii\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File ".\librarii\modele_a1_lib\led_custom.lib"
+        (Type "Schematic Library"))
+      (File ".\librarii\modele_a1_lib\mjd31cg.lib"
+        (Type "Schematic Library")))
+    ("Allegro Netlist Directory" "allegro")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420")
+    (NoModify)
+    (File ".\gvs_2_stabilizator_ers.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (PSPICE_Regenerate_Netlist_Flag "FALSE")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "TRUE")
+    (DRC_View_Output "TRUE")
+    (DRC_View_Output_Type "2")
+    (DRC_Preserved_Waived "FALSE")
+    (RUN_Online_Rules "TRUE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Off-Page_Connectors "FALSE")
+    (DRC_Check_Ports "FALSE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Check_Single_Node_Nets_Online "FALSE")
+    (DRC_Check_No_Driving_Source_Online "FALSE")
+    (DRC_Check_Duplicate_NetNames_Online "FALSE")
+    (DRC_Check_Off-Page_Connectors_Online "FALSE")
+    (DRC_Check_Ports_Online "FALSE")
+    (DRC_Check_Unconnected_Nets_Online "FALSE")
+    (DRC_Check_Floating_Pins_Online "FALSE")
+    (DRC_Run_Electrical_Reports "TRUE")
+    (DRC_Report_Netnames "FALSE")
+    (DRC_Report_Off-grid_Objects "FALSE")
+    (DRC_Report_Ports_and_Off-page_Connectors "FALSE")
+    (DRC_Check_for_Misleading_TAP "FALSE")
+    (DRC_Run_Physical_Rules "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync "TRUE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
+    (DRC_Check_High_Speed_Props_Syntax "TRUE")
+    (DRC_Check_Missing_Pin_Numbers "TRUE")
+    (DRC_Check_Device_With_No_Pins "TRUE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility_Online "FALSE")
+    (DRC_Check_PCB_Footprint_Property_Online "FALSE")
+    (DRC_Check_Normal_Convert_View_Sync_Online "FALSE")
+    (DRC_Check_Incorrect_PinGroup_Assignment_Online "FALSE")
+    (DRC_Check_Missing_Pin_Numbers_Online "FALSE")
+    (DRC_Check_Device_With_No_Pins_Online "FALSE")
+    (DRC_Check_Power_Ground_Short_Online "FALSE")
+    (DRC_Check_Name_Prop_For_HierBlocks_Online "FALSE")
+    (DRC_Run_Physical_Reports "TRUE")
+    (DRC_Visible_Power_pins "FALSE")
+    (DRC_Report_Unused_Part_Packages "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Run_Simulation_Rules "TRUE")
+    (DRC_Check_Pspice_Model_Lib_Path_Online "TRUE")
+    (DRC_Run_Custom_Rules "FALSE")
+    (DRC_Report_File
+       "C:\PROIECT CEF2\ORCADX\GVS_2.0_STABILIZATOR_ERS\GVS_2_STABILIZATOR_ERS.DRC")
+    (BOM_Scope "0")
+    (BOM_Mode "0")
+    (BOM_Report_File
+       "C:\PROIECT CEF2\ORCADX\GVS_2.0_STABILIZATOR_ERS\GVS_2_STABILIZATOR_ERS.BOM")
+    (BOM_Merge_Include "FALSE")
+    (BOM_Property_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_Header "Item\tQuantity\tReference\tPart")
+    (BOM_Include_File
+       "C:\PROIECT CEF2\ORCADX\GVS_2.0_STABILIZATOR_ERS\GVS_2_STABILIZATOR_ERS.INC")
+    (BOM_Include_File_Combine_7.0 "{Item}\t{Quantity}\t{Reference}\t{Value}")
+    (BOM_One_Part_Per_Line "FALSE")
+    (Open_BOM_in_Excel "FALSE")
+    (BOM_View_Output "FALSE")
+    (Netlist_TAB "0")
+    ("Create Allegro Netlist" "TRUE")
+    ("View Allegro Netlist Files" "TRUE")
+    ("Allegro Netlist Create DCF File" "FALSE")
+    ("Update Allegro Board" "FALSE")
+    ("Allegro Netlist Output Board File" ".\allegro\gvs_2_stabilizator_ers.brd")
+    ("Allegro Netlist Remove Etch" "FALSE")
+    ("Allegro Netlist Place Changed Component" "ALWAYS_REPLACE")
+    ("Allegro Netlist Open Board in Allegro" "ALLEGRO")
+    ("Allegro Setup Backup Versions" "3")
+    ("Allegro Setup Ignore Constraints" "FALSE")
+    ("Allegro Setup Part Type Length" "255")
+    ("Allegro Netlist Combine Property String" "PCB Footprint")
+    ("Allegro Netlist Ignore Fixed Property" "FALSE")
+    ("Allegro Netlist User Defined Property" "FALSE"))
+  (Folder "Layout"
+    (File ".\allegro\gvs_2_stabilizator_ers.brd"
+      (Type "Board File")
+      (OutputBoard ".\allegro\gvs_2_stabilizator_ers.brd")
+      (NetListPath ".\allegro")
+      (ActiveBoard "1")))
+  (Folder "Outputs"
+    (File ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\schematic1.net"
+      (Type "Report"))
+    (File ".\gvs_2_stabilizator_ers.drc"
+      (Type "Report"))
+    (File ".\gvs_2_stabilizator_ers.bom"
+      (Type "Report"))
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles"
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\tensiune_intrare.sim"
+        (DisplayName "SCHEMATIC1-Tensiune_Intrare")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\temperatura.sim"
+        (DisplayName "SCHEMATIC1-Temperatura")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\bp.sim"
+        (DisplayName "SCHEMATIC1-BP")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\v_out_pot.sim"
+        (DisplayName "SCHEMATIC1-V_Out_Pot")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\max_current.sim"
+        (DisplayName "SCHEMATIC1-Max_Current")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\amplif.sim"
+        (DisplayName "SCHEMATIC1-Amplif")
+        (Type "PSpice Profile"))
+      (File.PSpice.{09528990-3187-11D2-BC7B-00A0C90CBF91}
+         ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\psrr.sim"
+        (DisplayName "SCHEMATIC1-PSRR")
+        (Type "PSpice Profile"))
+      (ActiveProfile ".\gvs_2_stabilizator_ers-pspicefiles\schematic1\bp.sim"))
+    (Folder "Model Libraries"
+      (Sort User)
+      (File
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\librarii\modele_a1_lib\bc846b.lib"
+        (Type "Schematic Library"))
+      (File
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\librarii\modele_a1_lib\bc856b.lib"
+        (Type "Schematic Library"))
+      (File
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\librarii\modele_a1_lib\bzx84c5v6.lib"
+        (Type "Schematic Library"))
+      (File
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\librarii\modele_a1_lib\led_custom.lib"
+        (Type "Schematic Library"))
+      (File
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\librarii\modele_a1_lib\mjd31cg.lib"
+        (Type "Schematic Library")))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (DefaultLibraryBrowseDirectory "library\PSpice")
+  (Folder "Logs"
+    (File ".\allegro\netlist.log"
+      (Type "Log File")
+      (LogFile
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\allegro\netlist.log"))
+    (File ".\allegro\netrev.lst"
+      (Type "Log File")
+      (LogFile
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\allegro\netrev.lst"))
+    (File ".\allegro\eco.txt"
+      (Type "Log File")
+      (LogFile
+         "C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\allegro\eco.txt"))
+    (File ".\allegro\genfeed.log"
+      (Type "Log File")
+      (LogFile
+         "c:\proiect cef2\orcadx\gvs_2.0_stabilizator_ers\allegro\genfeed.log")))
+  (PartMRUSelector
+    (GND
+      (LibraryName "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (BZX84-C5V6
+      (FullPartName "BZX84-C5V6.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\BZX84C5V6.OLB")
+      (DeviceIndex "0"))
+    (0
+      (LibraryName "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    ("CONN TRBLK 2"
+      (FullPartName "CONN TRBLK 2.Normal")
+      (LibraryName "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\CONNECTOR.OLB")
+      (DeviceIndex "0"))
+    (POT
+      (FullPartName "POT.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (R
+      (FullPartName "R.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (VSIN
+      (FullPartName "VSIN.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\SOURCE.OLB")
+      (DeviceIndex "0"))
+    (VAC
+      (FullPartName "VAC.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\SOURCE.OLB")
+      (DeviceIndex "0"))
+    (C
+      (FullPartName "C.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\ANALOG.OLB")
+      (DeviceIndex "0"))
+    (1N4148
+      (FullPartName "1N4148.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\1N4148.OLB")
+      (DeviceIndex "0"))
+    (PARAM
+      (FullPartName "PARAM.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\SPECIAL.OLB")
+      (DeviceIndex "0"))
+    (Dbreak
+      (FullPartName "Dbreak.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\BREAKOUT.OLB")
+      (DeviceIndex "0"))
+    (BZX84-C6V8
+      (FullPartName "BZX84-C6V8.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\BZX84C6V8.OLB")
+      (DeviceIndex "0"))
+    (LED
+      (FullPartName "LED.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\TCLSCRIPTS\CAPPSPICEMODELAPP\LED\HYBRID\SUPPORTFILES\LED.OLB")
+      (DeviceIndex "0"))
+    (LB_543C-TYP
+      (FullPartName "LB_543C-TYP.Normal")
+      (LibraryName
+         "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\PSPICE\OSRAM_5MMRADIAL.OLB")
+      (DeviceIndex "0"))
+    (LED55BF/TO
+      (FullPartName "LED55BF/TO.Normal")
+      (LibraryName "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (LED55B/TO
+      (FullPartName "LED55B/TO.Normal")
+      (LibraryName "C:\CADENCE\ORCADX_24.1\TOOLS\CAPTURE\LIBRARY\DISCRETE.OLB")
+      (DeviceIndex "0"))
+    (OF-SMD2012B
+      (FullPartName "OF-SMD2012B.Normal")
+      (LibraryName
+         "C:\USERS\VICTO\APPDATA\ROAMING\SPB_DATA\CDSSETUP\ORCAD_CAPTURE\24.1.0\TEMP\DOWNLOADED_PARTS\SAMACSYS_PART_1760554263\OF-SMD2012B\CAPTURE\OF-SMD2012B.OLB")
+      (DeviceIndex "0"))
+    (QMJD31C
+      (FullPartName "QMJD31C.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\MJD31CG.OLB")
+      (DeviceIndex "0"))
+    (QBC856B
+      (FullPartName "QBC856B.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\BC856B.OLB")
+      (DeviceIndex "0"))
+    (QBC846B
+      (FullPartName "QBC846B.Normal")
+      (LibraryName
+         "C:\PROIECT CEF2\MODELE TEAMS\ONEDRIVE_1_15-10-2025\MODELE PSPICE_ANEXA 1\LIB_MODELEPSPICE_ANEXA_1\LIB_MODELEPSPICE_ANEXA_1\MODELE_A1_LIB\BC846B.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "C:\Proiect CEF2\P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX\Schematics\gvs_2_stabilizator_ers.dsn")
+      (Path "Design Resources"
+         "C:\Proiect CEF2\P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX\Schematics\gvs_2_stabilizator_ers.dsn"
+         "SCHEMATIC1")
+      (Path "Design Resources" "Library")
+      (Path "Layout")
+      (Path "Outputs")
+      (Path "PSpice Resources")
+      (Path "PSpice Resources" "Model Libraries")
+      (Path "PSpice Resources" "Simulation Profiles")
+      (Path "Logs")
+      (Select "Design Resources"
+         "C:\Proiect CEF2\P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX\Schematics\gvs_2_stabilizator_ers.dsn"
+         "SCHEMATIC1" "PAGE1"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 200 0 761"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 5 1461 24 779")
+        (Scroll "-227 -1")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         "C:\PROIECT CEF2\P1_2025_432D_GRAMA_VICTOR-STEFAN_SERS_N14_ORCADX\SCHEMATICS\GVS_2_STABILIZATOR_ERS.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "PAGE1")))
+  (MPSSessionName "victo")
+  (LastUsedLibraryBrowseDirectory
+     "C:\Proiect CEF2\modele teams\OneDrive_1_15-10-2025\Modele PSpice_Anexa 1\Lib_ModelePSpice_Anexa_1\Lib_ModelePSpice_Anexa_1\Modele_A1_lib")
+  (ISPCBBASICLICENSE "false"))

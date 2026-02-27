@@ -1,0 +1,37 @@
+** Profile: "SCHEMATIC1-Tensiune_Intrare"  [ c:\proiect cef2\orcadx\gvs_2.0_stabilizator_ers\gvs_2_stabilizator_ers-pspicefiles\schematic1\tensiune_intrare.sim ] 
+
+** Creating circuit file "Tensiune_Intrare.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../librarii/1n4148.lib" 
+.LIB "../../../librarii/bc807-25.lib" 
+.LIB "../../../librarii/bc817-25.lib" 
+.LIB "../../../librarii/bc846b.lib" 
+.LIB "../../../librarii/bc856b.lib" 
+.LIB "../../../librarii/bzx84c2v7.lib" 
+.LIB "../../../librarii/bzx84c5v1.lib" 
+.LIB "../../../librarii/bzx84c5v6.lib" 
+.LIB "../../../librarii/bzx84c6v2.lib" 
+.LIB "../../../librarii/bzx84c6v8.lib" 
+.LIB "../../../librarii/bzx84c8v2.lib" 
+.LIB "../../../librarii/bzx84c10.lib" 
+.LIB "../../../librarii/irfr120npbf.lib" 
+.LIB "../../../librarii/led_custom.lib" 
+.LIB "../../../librarii/mjd31cg.lib" 
+.LIB "../../../librarii/mjd32cg.lib" 
+.LIB "../../../librarii/mmbfj177lt1g.lib" 
+.LIB "../../../librarii/mmbfj309lt1g.lib" 
+* From [PSPICE NETLIST] section of C:\Users\victo\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.DC LIN V_V1 25.2 28 0.01 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

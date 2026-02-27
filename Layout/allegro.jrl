@@ -1,0 +1,25 @@
+\t (00:00:03) allegro 24.1 S006 (4326263) [7/24/2025] Windows SPB 64-bit Edition
+\t (00:00:03)     Journal start - Sun Dec 14 01:18:46 2025
+\t (00:00:03)         Host=MACBOOKG16 User=victo Pid=528 CPUs=22
+\t (00:00:03) CmdLine= c:\cadence\orcadx_24.1\tools\bin\allegro.exe C:\Proiect CEF2\P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX\Layout\gvs_2_stabilizator_ers.brd
+\t (00:00:03) 
+\t (00:00:03) Loading axlcore.cxt 
+\t (00:00:06) Opening existing design...
+\i (00:00:06) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "gvs_2_stabilizator_ers"
+\d (00:00:06) Design opened: C:/Proiect CEF2/P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX/Layout/gvs_2_stabilizator_ers.brd
+\i (00:00:06) trapsize 1851
+\i (00:00:06) trapsize 1895
+\i (00:00:06) trapsize 1851
+\i (00:00:06) trapsize 1467
+\i (00:00:06) trapsize 1467
+\i (00:00:13) fillin no 
+\i (00:00:13) generaledit 
+\i (00:00:15) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "Start Page"
+\i (00:00:22) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "gvs_2_stabilizator_ers"
+\i (00:00:22) opencd C:/POLI/Stabilizator-Tensiune-cu-Reglaj-Serie-master/Stabilizator-Tensiune-cu-Reglaj-Serie-master/Schematics/allegro/stabilizator_tensiune_cu_ers.brd 
+\e (00:00:22) Do you want to save the changes you made to gvs_2_stabilizator_ers.brd?
+\i (00:00:24) fillin no 
+\t (00:00:24) Opening existing design...
+\i (00:00:24) trapsize 624
+\t (00:00:24) > Sending response DoneOpenBoard
+\t (00:00:24)     Journal end - Sun Dec 14 01:19:08 2025

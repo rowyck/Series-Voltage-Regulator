@@ -1,0 +1,53 @@
+** Profile: "SCHEMATIC1-PSRR"  [ c:\proiect cef2\orcadx\gvs_2.0_stabilizator_ers\gvs_2_stabilizator_ers-PSpiceFiles\SCHEMATIC1\PSRR.sim ] 
+
+** Creating circuit file "PSRR.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/1n4148.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc807-25.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc817-25.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc846b.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc856b.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c2v7.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c5v1.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c5v6.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c6v2.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c6v8.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c8v2.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c10.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/irfr120npbf.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mjd31cg.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mjd32cg.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mmbfj177lt1g.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mmbfj309lt1g.lib" 
+* From [PSPICE NETLIST] section of C:\Users\victo\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.AC DEC 100 10Hz 10MEG
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+.END

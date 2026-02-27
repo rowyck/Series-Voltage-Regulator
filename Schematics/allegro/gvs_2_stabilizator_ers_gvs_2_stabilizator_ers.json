@@ -1,0 +1,314 @@
+{
+	"Gate Swap" : [],
+	"Ref Des" : [],
+	"Pin Swap" : [],
+	"Component Property" : [],
+	"Net Property" : [
+		{
+			"Name" : "GND",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):gnd",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "26 MIL"
+		},
+		{
+			"Name" : "N18339",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n18339",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N18343",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n18343",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N18347",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n18347",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N18351",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n18351",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N24957",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n24957",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N25107",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n25107",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09882",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09882",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09908",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09908",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09778",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09778",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N34657",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n34657",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09560",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09560",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N10132",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n10132",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09510",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09510",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N36013",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n36013",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09516",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09516",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N36017",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n36017",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N10266",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n10266",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09464",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09464",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N36718",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n36718",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09554",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09554",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09348",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09348",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N11667",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n11667",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N42898",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n42898",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N42902",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n42902",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N42906",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n42906",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N42910",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n42910",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N43636",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n43636",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N43640",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n43640",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N09676",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n09676",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N15149",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n15149",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N62927",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n62927",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N62931",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n62931",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "N62955",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):n62955",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "16 MIL"
+		},
+		{
+			"Name" : "VOUT",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):vout",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "18 MIL"
+		},
+		{
+			"Name" : "VIN",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):vin",
+			"PropName" : "MIN_LINE_WIDTH",
+			"Logical" : null,
+			"Physical" : "18 MIL"
+		}
+	],
+	"Pin Property" : [],
+	"Component" : [
+		{
+			"Name" : "LED1",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins23895@gvs_2_stabilizator_ers.\\led_7.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "LED1"
+		},
+		{
+			"Name" : "LED2",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins24271@gvs_2_stabilizator_ers.\\led_7.normal\\(chips)",
+			"Logical" : null,
+			"Physical" : "LED2"
+		},
+		{
+			"Name" : "LED1",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins23895@gvs_2_stabilizator_ers.\\led_8.normal\\(chips)",
+			"Logical" : "LED1",
+			"Physical" : null
+		},
+		{
+			"Name" : "LED2",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins24271@gvs_2_stabilizator_ers.\\led_8.normal\\(chips)",
+			"Logical" : "LED2",
+			"Physical" : null
+		}
+	],
+	"Net" : [],
+	"Connection" : [
+		{
+			"Name" : "LED1.2",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins23895@gvs_2_stabilizator_ers.\\led_8.normal\\(chips):C",
+			"Logical" : "N09554",
+			"Physical" : null
+		},
+		{
+			"Name" : "LED1.1",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins23895@gvs_2_stabilizator_ers.\\led_8.normal\\(chips):A",
+			"Logical" : "VIN",
+			"Physical" : null
+		},
+		{
+			"Name" : "LED2.2",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins24271@gvs_2_stabilizator_ers.\\led_8.normal\\(chips):C",
+			"Logical" : "GND",
+			"Physical" : null
+		},
+		{
+			"Name" : "LED2.1",
+			"C_PATH" : "@gvs_2_stabilizator_ers.schematic1(sch_1):ins24271@gvs_2_stabilizator_ers.\\led_8.normal\\(chips):A",
+			"Logical" : "N15149",
+			"Physical" : null
+		}
+	]
+}

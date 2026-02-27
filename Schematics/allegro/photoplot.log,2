@@ -1,0 +1,317 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    ARTWORK LOG                                                      )
+(                                                                     )
+(    Drawing          : gvs_2_stabilizator_ers.brd                    )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Dec 14 00:31:58 2025                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+ ---- Photoplot outline rectangle not found; using drawing extents.
+
+
+
+Results from parameter file ...
+    DEVICE-TYPE           GERBER_RS274X
+    OUTPUT-UNITS          INCHES
+    FILM-SIZE             2400000 1600000
+    FORMAT                2.5
+    ABORT-ON-ERROR        NO
+    SCALE                 1
+    SUPPRESS-LEAD-ZEROES  YES
+    SUPPRESS-TRAIL-ZEROES NO
+    SUPPRESS-EQUAL        YES
+    UNDEF-APT-CONT        NO
+
+
+
+================================================================
+     PROCESSING FILM < TOP >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/TOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01800                                  DARK 
+  CIRCLE     0.02600                                  DARK 
+  CIRCLE     0.03150                                  DARK 
+  CIRCLE     0.03940                                  DARK 
+  SQUARE     0.05118                     0.000 NO     DARK 
+  RECTANGLE  0.04000     x 0.05600       0.000 NO     DARK 
+  RECTANGLE  0.04000     x 0.05600      90.000 NO     DARK 
+  RECTANGLE  0.05118     x 0.07874       0.000 NO     DARK 
+  RECTANGLE  0.05912     x 0.03940       0.000 NO     DARK 
+  RECTANGLE  0.05912     x 0.03940      90.000 NO     DARK 
+  RECTANGLE  0.06299     x 0.11811       0.000 NO     DARK 
+  RECTANGLE  0.07600     x 0.04800      90.000 NO     DARK 
+  RECTANGLE  0.07600     x 0.12000       0.000 NO     DARK 
+  RECTANGLE  0.22835     x 0.24409       0.000 NO     DARK 
+
+     TOP created.
+
+
+================================================================
+     PROCESSING FILM < BOTTOM >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/BOTTOM.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.01800                                  DARK 
+  CIRCLE     0.02600                                  DARK 
+  CIRCLE     0.03150                                  DARK 
+
+     BOTTOM created.
+
+
+================================================================
+     PROCESSING FILM < BO >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/BO.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                4.00 MIL
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00400                                  DARK 
+
+     BO created.
+
+
+================================================================
+     PROCESSING FILM < SMBOT >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/SMBOT.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.04400                                  DARK 
+
+     SMBOT created.
+
+
+================================================================
+     PROCESSING FILM < SMTOP >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/SMTOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.04400                                  DARK 
+  CIRCLE     0.07880                                  DARK 
+  SQUARE     0.05630                     0.000 NO     DARK 
+  RECTANGLE  0.04400     x 0.06160       0.000 NO     DARK 
+  RECTANGLE  0.04400     x 0.06160      90.000 NO     DARK 
+  RECTANGLE  0.05906     x 0.08661       0.000 NO     DARK 
+  RECTANGLE  0.06503     x 0.04343       0.000 NO     DARK 
+  RECTANGLE  0.06503     x 0.04343      90.000 NO     DARK 
+  RECTANGLE  0.06929     x 0.12992       0.000 NO     DARK 
+  RECTANGLE  0.08360     x 0.05240      90.000 NO     DARK 
+  RECTANGLE  0.08360     x 0.05280      90.000 NO     DARK 
+  RECTANGLE  0.08360     x 0.13200       0.000 NO     DARK 
+  RECTANGLE  0.25118     x 0.26850       0.000 NO     DARK 
+
+     SMTOP created.
+
+
+================================================================
+     PROCESSING FILM < SPTOP >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/SPTOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.03940                                  DARK 
+  SQUARE     0.04606                     0.000 NO     DARK 
+  RECTANGLE  0.03600     x 0.05040       0.000 NO     DARK 
+  RECTANGLE  0.03600     x 0.05040      90.000 NO     DARK 
+  RECTANGLE  0.04607     x 0.07086       0.000 NO     DARK 
+  RECTANGLE  0.05320     x 0.03546       0.000 NO     DARK 
+  RECTANGLE  0.05320     x 0.03546      90.000 NO     DARK 
+  RECTANGLE  0.05669     x 0.10630       0.000 NO     DARK 
+  RECTANGLE  0.06840     x 0.04320      90.000 NO     DARK 
+  RECTANGLE  0.06840     x 0.10800       0.000 NO     DARK 
+  RECTANGLE  0.20551     x 0.21969       0.000 NO     DARK 
+
+     SPTOP created.
+
+
+================================================================
+     PROCESSING FILM < SSTOP >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/SSTOP.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00300                                  DARK 
+  CIRCLE     0.00394                                  DARK 
+  CIRCLE     0.00400                                  DARK 
+  CIRCLE     0.00600                                  DARK 
+  CIRCLE     0.00787                                  DARK 
+  CIRCLE     0.00800                                  DARK 
+
+     SSTOP created.
+
+
+================================================================
+     PROCESSING FILM < FAB >
+     TO FILE < C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/FAB.art > ...
+================================================================
+
+  FILM PARAMETERS :
+  ---------------------------------------------------------
+  Undefined line width                0.00
+  Mirror code                         NONE
+  Rotate angle                        NONE
+  Offset x:                           0.00
+  Offset y:                           0.00
+  Plot negative                       NO
+  Suppress unconnected internal pads  NO
+  Draw holes only                     NO
+
+    WARNING: rectangle or unfilled shape composed 0 width line found at (-1976.50 -1443.00) in MIL
+           ... ignored.
+
+    WARNING: 0 width line found at (-1976.50 -1193.00) in MIL
+           ... ignored.
+
+    WARNING: Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+    WARNING: text composed 0 width line found at (-1527.00 -1130.50) in MIL
+           ... ignored.
+
+    WARNING: text having Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+    WARNING: rectangle or unfilled shape having Multiple 0 width lines; all will be treated the same as the first.
+           ... ignored.
+
+
+
+  APERTURES USED (UNIT = IN):
+  ---------------------------------------------------------
+  TYPE       SIZE/NAME                   ROT   MIRROR MODE 
+  ---------------------------------------------------------
+  CIRCLE     0.00394                                  DARK 
+
+     FAB created with warnings
+
+
+------------------------------------------------------
+ SUMMARY:
+        TOP created.
+        BOTTOM created.
+        BO created.
+        SMBOT created.
+        SMTOP created.
+        SPTOP created.
+        SSTOP created.
+        FAB created with warnings
+
+ ARTWORK had warnings

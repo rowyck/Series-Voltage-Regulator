@@ -1,0 +1,121 @@
+
+**** 11/15/25 17:44:17 ***** PSpice 24.1.0 (24 July 2025) ***** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-BP"  [ c:\proiect cef2\orcadx\gvs_2.0_stabilizator_ers\gvs_2_stabilizator_ers-pspicefiles\schematic1\bp.sim 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "BP.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/1n4148.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc807-25.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc817-25.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc846b.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bc856b.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c2v7.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c5v1.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c5v6.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c6v2.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c6v8.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c8v2.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/bzx84c10.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/irfr120npbf.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mjd31cg.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mjd32cg.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mmbfj177lt1g.lib" 
+.LIB "c:/proiect cef2/modele teams/onedrive_1_15-10-2025/modele pspice_anexa 1/lib_modelepspice_anexa_1/lib_modelepspice_anexa_1/mo"
++ "dele_a1_lib/mmbfj309lt1g.lib" 
+* From [PSPICE NETLIST] section of C:\Users\victo\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\24.1.0\PSpice.ini file:
+.lib "nom.lib" 
+
+*Analysis directives: 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source GVS_2_STABILIZATOR_ERS
+R_R6         N24957 N09270  330 TC=0,0 
+R_R17         0 N10132  2.2k TC=0,0 
+V_V1         N09270 0 28
+R_R8         N36718 N09270  5.6k TC=0,0 
+R_R13         0 N10266  150 TC=0,0 
+R_R14         N09778 N36013  15k TC=0,0 
+R_R10         N09510 N09270  820 TC=0,0 
+R_R25         N15149 N09366  1.5k TC=0,0 
+R_R11         N09516 N09270  820 TC=0,0 
+R_R12         0 N11667  150 TC=0,0 
+D_DZ         0 N09778 BZX84-C5V6 
+Q_Q4         N09676 N09778 N09908 QBC846B 
+Q_Q3         N09464 N09676 N09516 QBC856B 
+Q_Q5         N09464 N09882 N09908 QBC846B 
+Q_Q2         N09676 N09676 N09510 QBC856B 
+Q_Q9         N09464 N09348 N09366 QBC846B 
+Q_Q6         N09908 N09560 N10266 QBC846B 
+Q_Q10         N09464 N10132 0 QBC846B 
+Q_Q7         N09560 N09560 N11667 QBC846B 
+Q_Q1         N09778 N09554 N25107 QBC856B 
+Q_Q8         N09270 N09464 N09348 QMJD31C 
+R_RL1         N42898 N09366  150 TC=0,0 
+R_R1         N18339 N09554  330 TC=0,0 
+R_R2         N18343 N18339  330 TC=0,0 
+R_R3         N18347 N18343  330 TC=0,0 
+R_R4         N18351 N18347  330 TC=0,0 
+R_R5         0 N18351  330 TC=0,0 
+X_LED1         N09270 N09554 LED PARAMS: IS=1.7603e-27 RS=1  BV=5 IBV=5e-6     
++     
+X_LED2         N15149 0 LED PARAMS: IS=1.7603e-27 RS=2  BV=5 IBV=5e-6         
+R_R7         N25107 N24957  100 TC=0,0 
+R_R18         N43636 N09348  0.47 TC=0,0 
+R_R20         N34657 N43640  0.47 TC=0,0 
+R_R21         N09366 N34657  0.47 TC=0,0 
+R_R22         N09366 N34657  1 TC=0,0 
+R_R15         N36013 N36017  2k TC=0,0 
+R_R16         N36017 N10132  2.2k TC=0,0 
+R_R9         N09560 N36718  510 TC=0,0 
+R_RL2         N42902 N42898  150 TC=0,0 
+R_RL3         N42906 N42902  150 TC=0,0 
+R_RL4         N42910 N42906  150 TC=0,0 
+R_RL5         0 N42910  100 TC=0,0 
+R_R19         N43640 N43636  0.47 TC=0,0 
+R_R26         N15149 N09366  1.5k TC=0,0 
+R_R23         N62931 N09366  4.7k TC=0,0 
+R_R24         0 N62955  10k TC=0,0 
+R_R27         N62927 N62931  330 TC=0,0 
+X_RP1         N62927 N09882 N62955 POT PARAMS: SET={Set_Por} VALUE=10k
+.PARAM  set_load=700 set_pot=0
+
+**** RESUMING BP.cir ****
+.END
+
+ERROR(ORPSIM-15167): Undefined parameter: Set_Por.
+

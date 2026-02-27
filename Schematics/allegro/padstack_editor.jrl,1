@@ -1,0 +1,9 @@
+\t (00:00:00) padstack_editor 24.1 S006 (4326263) [7/24/2025] Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Sat Dec 13 17:28:27 2025
+\t (00:00:00)         Host=MACBOOKG16 User=victo Pid=11480 CPUs=22
+\t (00:00:00) CmdLine= padstack_editor -mpssession victo -file C:/Users/victo/AppData/Local/Temp/#Taaaafo07448.tmp -pname R120_220-1 -data C:/Users/victo/AppData/Local/Temp/#Taaaafr07448.tmp
+\t (00:00:00) 
+\d (00:00:10) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:11) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:00:15) QtSignal MainWindow Exit triggered
+\t (00:00:15)     Journal end - Sat Dec 13 17:28:42 2025

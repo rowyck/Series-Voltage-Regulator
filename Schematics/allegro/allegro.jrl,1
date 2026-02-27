@@ -1,0 +1,29 @@
+\t (01:25:36) allegro 24.1 S006 (4326263) [7/24/2025] Windows SPB 64-bit Edition
+\t (01:25:36)     Journal start - Sun Dec 14 00:35:44 2025
+\t (01:25:36)         Host=MACBOOKG16 User=victo Pid=28376 CPUs=22
+\t (01:25:36) CmdLine= c:\cadence\orcadx_24.1\tools\bin\allegro.exe C:\Proiect CEF2\orcadx\gvs_2.0_stabilizator_ers\allegro\gvs_2_stabilizator_ers.brd
+\t (01:25:36) 
+\d (01:25:36) Design opened: C:/Proiect CEF2/orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd
+\i (01:25:36) generaledit 
+\i (01:25:36) zoom in 1 
+\i (01:25:36) setwindow pcb
+\i (01:25:36) zoom in 734.75 934.52
+\i (01:25:36) trapsize 733
+\i (01:25:37) zoom out 1 
+\i (01:25:37) setwindow pcb
+\i (01:25:37) zoom out 736.22 934.52
+\i (01:25:37) trapsize 1467
+\i (01:26:00) artwork 
+\i (01:26:07) setwindow form.film_control
+\i (01:26:07) FORM film_control filmtree  FAB 
+\i (01:26:35) FORM film_control undefined_line_width 10.00 
+\i (01:26:39) FORM film_control select_all  
+\i (01:26:44) FORM film_control create  
+\t (01:26:44) Checking db records
+\t (01:26:44)     checking for orphans...
+\t (01:26:44)     Checked 100 percent
+\t (01:26:44) Done dbdoctor.
+\t (01:26:44) Starting Create artwork films...
+\t (01:26:44) SpawnProcessExit background process completed status = 1
+
+\w (01:26:44) WARNING(SPMHGE-269): artwork had warnings, use Viewlog to review the log file.

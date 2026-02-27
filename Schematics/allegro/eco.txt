@@ -1,0 +1,92 @@
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   1  |
+|------------------------------------------------------------------------------|
+|  c:.../orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd    |
+|                                                    Thu Dec  4 13:56:34 2025  |
+|------------------------------------------------------------------------------|
+| NET CHANGES                                                                  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   net  name |  type of change |    pin_id     |   x   |   y   |   to  net    |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+  GND          pins ADDED TO this existing net (pins not previously on any net)
+                                 LED2.2                         
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N09554       pins ADDED TO this existing net (pins not previously on any net)
+                                 LED1.2                         
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  N15149       pins ADDED TO this existing net (pins not previously on any net)
+                                 LED2.1                         
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -  
+  VIN          pins ADDED TO this existing net (pins not previously on any net)
+                                 LED1.1                         
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   2  |
+|------------------------------------------------------------------------------|
+|  c:.../orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd    |
+|                                                    Thu Dec  4 13:56:34 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENT DEFINITION added to design                                         |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    device type                                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ LED_8_SMD080512_5V,OF2012B,LED
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   3  |
+|------------------------------------------------------------------------------|
+|  c:.../orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd    |
+|                                                    Thu Dec  4 13:56:34 2025  |
+|------------------------------------------------------------------------------|
+| COMPONENTS CHANGED from one device type to another in design                 |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    ref des        | new device type     |   x   |   y   |  old  device type  |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ LED1                LED_8_SMD080512_5V,OF2012B,LED                 LED_7_SMD080512_5V,OF2012B,LED
+ LED2                LED_8_SMD080512_5V,OF2012B,LED                 LED_7_SMD080512_5V,OF2012B,LED
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   4  |
+|------------------------------------------------------------------------------|
+|  c:.../orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd    |
+|                                                    Thu Dec  4 13:56:34 2025  |
+|------------------------------------------------------------------------------|
+| SLOT PROPERTIES added to design                                              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|   slot_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ LED1.2                         PRIM_FILE      .\pstchip.dat
+ LED1.2                         SCH_BBOX       (80,140,100,180)
+ LED1.2                         SCH_MIRROR     (0)
+ LED1.2                         SCH_ORIENT     (270)
+ LED1.2                         XY             (80,140)
+ LED2.2                         PRIM_FILE      .\pstchip.dat
+ LED2.2                         SCH_BBOX       (850,390,870,430)
+ LED2.2                         SCH_MIRROR     (0)
+ LED2.2                         SCH_ORIENT     (270)
+ LED2.2                         XY             (850,390)
+|------------------------------------------------------------------------------|
+|                                 ECO   REPORT                                 |
+|                                                                    Page   5  |
+|------------------------------------------------------------------------------|
+|  c:.../orcadx/gvs_2.0_stabilizator_ers/allegro/gvs_2_stabilizator_ers.brd    |
+|                                                    Thu Dec  4 13:56:34 2025  |
+|------------------------------------------------------------------------------|
+| PIN PROPERTIES added to design                                               |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+|    pin_id    |   x   |   y   |   property   |             value              |
+|- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - |
+ LED1.1                         SCH_LOC        (90,140)
+ LED1.2                         SCH_LOC        (90,180)
+ LED2.1                         SCH_LOC        (860,390)
+ LED2.2                         SCH_LOC        (860,430)
+|------------------------------------------------------------------------------|
+|       Nets changed          :       4                                        |
+|       Comp definitions added:       1                                        |
+|       Components changed    :       2                                        |
+|       Pin property added    :       4                                        |
+|       Slot property added   :      10                                        |
+|                                                                              |
+|   Total ECO changes reported:      21                                        |
+|------------------------------------------------------------------------------|

@@ -1,0 +1,36 @@
+\t (00:00:02) allegro 24.1 S006 (4326263) [7/24/2025] Windows SPB 64-bit Edition
+\t (00:00:02)     Journal start - Sun Dec 14 15:25:17 2025
+\t (00:00:02)         Host=MACBOOKG16 User=victo Pid=16252 CPUs=22
+\t (00:00:02) CmdLine= c:\cadence\orcadx_24.1\tools\bin\allegro.exe C:\Proiect CEF2\P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX\Schematics\allegro\gvs_2_stabilizator_ers.brd
+\t (00:00:02) 
+\t (00:00:02) Loading axlcore.cxt 
+\t (00:00:05) Opening existing design...
+\i (00:00:05) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "gvs_2_stabilizator_ers"
+\d (00:00:05) Design opened: C:/Proiect CEF2/P1_2025_432D_Grama_Victor-Stefan_SERS_N14_OrCADX/Schematics/allegro/gvs_2_stabilizator_ers.brd
+\i (00:00:05) trapsize 1851
+\i (00:00:05) trapsize 1895
+\i (00:00:05) trapsize 1851
+\i (00:00:06) trapsize 1467
+\i (00:00:06) trapsize 1467
+\t (00:00:06) > Sending response DoneOpenBoard
+\i (00:00:06) generaledit 
+\i (00:00:08) zoom in 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom in 1447.49 714.54
+\i (00:00:08) trapsize 733
+\i (00:00:08) zoom out 1 
+\i (00:00:08) setwindow pcb
+\i (00:00:08) zoom out 1388.83 718.94
+\i (00:00:08) trapsize 1467
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in 928.34 947.72
+\i (00:00:09) trapsize 733
+\i (00:00:16) exit 
+\t (00:00:16) Lic Summary:
+[15:25:30.347712] Cdslmd servers:C:\Users\victo\AppData\Roaming\Cadence\VBL\SPB\license\license.txt
+[15:25:30.876000] Feature usage summary:
+[15:25:30.876000] OrCAD_X_PCB_Professional_Plus
+[15:25:30.876000] OrCAD_X_Professional_Plus
+
+\t (00:00:16)     Journal end - Sun Dec 14 15:25:30 2025

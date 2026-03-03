@@ -12,7 +12,7 @@ The design includes:
 * Current mirror biasing
 * Overcurrent protection
 * Thermal protection
-* LED indication for input and output presence
+* LED indication for input presence
 
 The entire system is implemented using discrete components.
 
@@ -77,8 +77,6 @@ Prevents excessive current during short-circuit conditions.
 
 Output voltage is defined by a resistive divider and a potentiometer:
 
-
-
 * 10 kΩ potentiometer allows adjustment between 7 V and 14 V
 
 ---
@@ -102,7 +100,7 @@ Thermal management is required.
 
 ---
 
-## LED Indicators
+## LED Indicator
 
 * Input voltage presence indicator
 * LED current: 5–15 mA
